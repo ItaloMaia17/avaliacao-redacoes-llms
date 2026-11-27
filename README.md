@@ -168,4 +168,4 @@ Os arquivos de resultados são JSONL: cada linha contém uma avaliação e inclu
 
 ## Citação e dados
 
-O pré-processamento identifica como origem do corpus o dataset `kamel-usp/aes_enem_dataset` e o trabalho de Silveira, Barbosa e Mauá (2024). Consulte a página do dataset e a publicação associada para obter os metadados bibliográficos completos e citar a fonte corretamente.
+O pré-processamento identifica como origem do corpus o dataset `kamel-usp/aes_enem_dataset` e o trabalho de Silveira, Barbosa e Mauá (2024).
