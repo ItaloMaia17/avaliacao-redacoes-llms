@@ -1,6 +1,6 @@
 """
 Construção dos prompts para as 6 condições do desenho fatorial 3x2
-(Seção 3.4 da metodologia).
+(Seção da metodologia).
 
 Inclui opcionalmente as rubricas de cada competência — recomendado para
 melhorar a qualidade da avaliação, especialmente na avaliação por competências

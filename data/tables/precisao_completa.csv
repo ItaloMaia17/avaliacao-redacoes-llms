@@ -1,127 +1,127 @@
 source,technique,structure,model,dimension,n,qwk,mae,mse,rmse,n_prev_arredondadas,n_ref_arredondadas,tipo,estratégia
-cot_estruturada.jsonl,cot,estruturada,deepseek-v4.1-flash-1017,competencia_1,231,0.4360593381513884,27.35930735930736,1222.5108225108224,34.96442223905355,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,deepseek-v4.1-flash-1017,competencia_2,231,0.4390583621218924,30.649350649350648,1835.4978354978355,42.842710412599196,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,deepseek-v4.1-flash-1017,competencia_3,231,0.48735758432403475,31.341991341991342,1707.3593073593074,41.32020458999819,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,deepseek-v4.1-flash-1017,competencia_4,231,0.43864657378447547,24.848484848484848,1109.95670995671,33.31601281601251,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,deepseek-v4.1-flash-1017,competencia_5,231,0.7149053210620966,30.303030303030305,1696.969696969697,41.19429204355498,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,deepseek-v4.1-flash-1017,total,231,0.6336015396624026,107.0995670995671,17456.277056277057,132.1222050083825,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,gemma-4-31b-it,competencia_1,231,0.5906461977865048,23.03030303030303,945.4545454545455,30.748244591432297,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,gemma-4-31b-it,competencia_2,231,0.6302175740031749,27.87878787878788,1662.3376623376623,40.771775315010046,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,gemma-4-31b-it,competencia_3,231,0.5950622589656304,28.571428571428573,1610.3896103896104,40.12965998347868,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,gemma-4-31b-it,competencia_4,231,0.5809382449511986,24.155844155844157,1047.6190476190477,32.36694374850748,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,gemma-4-31b-it,competencia_5,231,0.7577060743926263,28.917748917748916,1662.3376623376623,40.771775315010046,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,gemma-4-31b-it,total,231,0.7228891386231981,99.48051948051948,16659.74025974026,129.07261622722405,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,gpt-oss-120b,competencia_1,231,0.23867786018145543,51.6017316017316,3335.064935064935,57.75002108280944,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,gpt-oss-120b,competencia_2,231,0.4469644019184883,37.4025974025974,2064.069264069264,45.43202905516398,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,gpt-oss-120b,competencia_3,231,0.39408584142781944,39.134199134199136,2088.311688311688,45.69804906461203,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,gpt-oss-120b,competencia_4,231,0.2693124808981059,39.56709956709957,2204.3290043290044,46.95028226037629,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,gpt-oss-120b,competencia_5,231,0.6618892933513981,32.900432900432904,1863.2034632034631,43.164840590502166,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,gpt-oss-120b,total,231,0.47508052379953614,151.25541125541125,32812.121212121216,181.1411637704727,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,llama-3.3-70b,competencia_1,231,0.5161290322580645,18.528138528138527,709.9567099567099,26.645012853378585,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,llama-3.3-70b,competencia_2,231,0.3708886747391795,35.324675324675326,2251.082251082251,47.44557145911777,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,llama-3.3-70b,competencia_3,231,0.4490070239711135,30.12987012987013,1880.5194805194806,43.36495682598428,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,llama-3.3-70b,competencia_4,231,0.4566390129160387,20.692640692640694,867.5324675324675,29.453904113588532,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,llama-3.3-70b,competencia_5,231,0.3715341004481294,52.467532467532465,4377.489177489178,66.16259651411194,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,llama-3.3-70b,total,231,0.5184808482737892,125.80086580086581,25615.584415584417,160.04869388902998,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,mimo-v2.6-flash,competencia_1,231,0.5750149432157801,20.952380952380953,820.7792207792207,28.649244680780342,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,mimo-v2.6-flash,competencia_2,231,0.3216438169059773,36.19047619047619,2382.683982683983,48.81274406017329,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,mimo-v2.6-flash,competencia_3,231,0.43371070814545687,29.09090909090909,1832.034632034632,42.80227367832966,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,mimo-v2.6-flash,competencia_4,231,0.519432957441289,18.095238095238095,708.2251082251082,26.612499097700468,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,mimo-v2.6-flash,competencia_5,231,0.5766414908701565,38.61471861471861,2632.034632034632,51.30335887673079,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,mimo-v2.6-flash,total,231,0.5644484608238471,101.73160173160173,19347.18614718615,139.09416287963398,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,qwen3.8-27b,competencia_1,231,0.3312901779040216,40.51948051948052,2212.987012987013,47.04239591035955,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,qwen3.8-27b,competencia_2,231,0.5611222000443556,30.82251082251082,1780.0865800865802,42.19107227941215,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,qwen3.8-27b,competencia_3,231,0.5953811240154854,28.3982683982684,1499.5670995670996,38.72424433823208,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,qwen3.8-27b,competencia_4,231,0.41091076207726207,30.38961038961039,1470.1298701298701,38.34227262604383,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,qwen3.8-27b,competencia_5,231,0.6951856536944714,31.68831168831169,1842.4242424242425,42.92346959909278,0,0,Por competências,CoT
-cot_estruturada.jsonl,cot,estruturada,qwen3.8-27b,total,231,0.6561849977116454,112.98701298701299,19748.91774891775,140.53084269624853,0,0,Por competências,CoT
-cot_holistica.jsonl,cot,holistica,deepseek-v4.1-flash-1017,total,231,0.5784469972785097,118.008658008658,22006.926406926406,148.34731681741468,0,0,Global,CoT
-cot_holistica.jsonl,cot,holistica,gemma-4-31b-it,total,231,0.7321754883584285,93.07359307359307,13141.12554112554,114.63474840171953,0,0,Global,CoT
-cot_holistica.jsonl,cot,holistica,gpt-oss-120b,total,231,0.28021757987841767,230.73593073593074,75194.8051948052,274.2167120997646,0,0,Global,CoT
-cot_holistica.jsonl,cot,holistica,llama-3.3-70b,total,231,0.5600555674420402,130.64935064935065,26896.969696969696,164.00295636655363,0,0,Global,CoT
-cot_holistica.jsonl,cot,holistica,mimo-v2.6-flash,total,231,0.5163829211935675,136.88311688311688,33103.030303030304,181.9423818219117,0,0,Global,CoT
-cot_holistica.jsonl,cot,holistica,qwen3.8-27b,total,231,0.485743821011011,204.93506493506493,64472.72727272727,253.9148031776156,0,0,Global,CoT
-few-shot_estruturada.jsonl,few-shot,estruturada,deepseek-v4.1-flash-1017,competencia_1,231,0.5146198830409356,31.515151515151516,1437.2294372294373,37.91080897619355,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,deepseek-v4.1-flash-1017,competencia_2,231,0.5392084571978546,33.073593073593074,1780.0865800865802,42.19107227941215,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,deepseek-v4.1-flash-1017,competencia_3,231,0.6281119463536725,27.35930735930736,1298.7012987012988,36.03749850782236,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,deepseek-v4.1-flash-1017,competencia_4,231,0.48915868582655664,29.17748917748918,1303.8961038961038,36.10950157363161,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,deepseek-v4.1-flash-1017,competencia_5,231,0.6761456371625862,33.073593073593074,1856.2770562770563,43.08453384077698,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,deepseek-v4.1-flash-1017,total,231,0.7031430129197985,103.80952380952381,17227.70562770563,131.25435469997035,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,gemma-4-31b-it,competencia_1,231,0.6842449335367182,19.047619047619047,716.8831168831168,26.774673049042388,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,gemma-4-31b-it,competencia_2,231,0.4576738414681434,33.76623376623377,2306.4935064935066,48.02596700216984,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,gemma-4-31b-it,competencia_3,231,0.5706831475554575,25.974025974025974,1458.008658008658,38.18387955680588,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,gemma-4-31b-it,competencia_4,231,0.638097871163948,17.575757575757574,618.1818181818181,24.863262420322442,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,gemma-4-31b-it,competencia_5,231,0.6577672515878996,33.59307359307359,2001.7316017316018,44.74071525726429,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,gemma-4-31b-it,total,231,0.7023559707185851,88.3982683982684,15316.017316017316,123.75789799450101,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,gpt-oss-120b,competencia_1,231,0.2840370286746444,44.32900432900433,2614.718614718615,51.134319343456745,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,gpt-oss-120b,competencia_2,231,0.45257853671891046,36.01731601731602,1918.6147186147186,43.80199445932478,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,gpt-oss-120b,competencia_3,231,0.4709013155862325,36.36363636363637,1797.4025974025974,42.395785137235016,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,gpt-oss-120b,competencia_4,231,0.3137999537262349,37.83549783549783,1934.1991341991343,43.97953085469574,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,gpt-oss-120b,competencia_5,231,0.708093371404604,30.12987012987013,1627.7056277056276,40.344833965523115,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,gpt-oss-120b,total,231,0.5363896839224703,140.34632034632034,26813.852813852813,163.74935973570342,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,llama-3.3-70b,competencia_1,231,0.6224331477594232,17.835497835497836,682.2510822510823,26.119936490180873,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,llama-3.3-70b,competencia_2,231,0.5779559597893729,29.437229437229437,1586.1471861471862,39.826463389901775,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,llama-3.3-70b,competencia_3,231,0.5452884564859763,28.225108225108226,1686.5800865800866,41.067993456949985,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,llama-3.3-70b,competencia_4,231,0.5579307957651496,20.173160173160174,832.9004329004329,28.86001443001082,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,llama-3.3-70b,competencia_5,231,0.3004846070162054,52.294372294372295,4453.679653679654,66.73589479193078,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,llama-3.3-70b,total,231,0.6378750190735132,108.31168831168831,20476.190476190477,143.09504001254018,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,mimo-v2.6-flash,competencia_1,231,0.6469070149370455,19.567099567099568,744.5887445887446,27.28715347171164,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,mimo-v2.6-flash,competencia_2,231,0.4932916354666783,31.341991341991342,1724.6753246753246,41.52921049906107,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,mimo-v2.6-flash,competencia_3,231,0.5559400230680507,27.532467532467532,1471.861471861472,38.364846824423424,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,mimo-v2.6-flash,competencia_4,231,0.529744810043489,22.07792207792208,902.1645021645022,30.036053371981183,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,mimo-v2.6-flash,competencia_5,231,0.6189179295702467,37.57575757575758,2341.125541125541,48.385178940720486,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,mimo-v2.6-flash,total,231,0.6916326085651165,90.47619047619048,15129.004329004329,123.00001759757731,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,qwen3.8-27b,competencia_1,231,0.5344385237813303,27.35930735930736,1167.0995670995671,34.16283897891929,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,qwen3.8-27b,competencia_2,231,0.5808966861598441,29.783549783549784,1489.1774891774892,38.58986251825068,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,qwen3.8-27b,competencia_3,231,0.6109629901567124,26.147186147186147,1270.995670995671,35.65102622640295,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,qwen3.8-27b,competencia_4,231,0.5393743257820928,24.5021645021645,950.6493506493506,30.832602073930616,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,qwen3.8-27b,competencia_5,231,0.764227526489689,27.532467532467532,1489.1774891774892,38.58986251825068,0,0,Por competências,Few-shot
-few-shot_estruturada.jsonl,few-shot,estruturada,qwen3.8-27b,total,231,0.7200701251710477,97.92207792207792,14796.536796536797,121.64101609464136,0,0,Por competências,Few-shot
-few-shot_holistica.jsonl,few-shot,holistica,deepseek-v4.1-flash-1017,total,231,0.7066812775112417,88.22510822510823,13397.402597402597,115.74714941372248,0,0,Global,Few-shot
-few-shot_holistica.jsonl,few-shot,holistica,gemma-4-31b-it,total,231,0.7388063965956455,85.28138528138528,12711.688311688311,112.7461232667816,0,0,Global,Few-shot
-few-shot_holistica.jsonl,few-shot,holistica,gpt-oss-120b,total,231,0.4411657261852465,175.32467532467533,41109.95670995671,202.75590425424534,0,0,Global,Few-shot
-few-shot_holistica.jsonl,few-shot,holistica,llama-3.3-70b,total,231,0.5450027597712732,110.04329004329004,21584.415584415583,146.916355741679,0,0,Global,Few-shot
-few-shot_holistica.jsonl,few-shot,holistica,mimo-v2.6-flash,total,231,0.644540094217707,99.82683982683983,16237.229437229436,127.42538772642379,0,0,Global,Few-shot
-few-shot_holistica.jsonl,few-shot,holistica,qwen3.8-27b,total,231,0.74854308471624,97.40259740259741,14810.38961038961,121.69794415021812,0,0,Global,Few-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,deepseek-v4.1-flash-1017,competencia_1,231,0.3989846199790952,38.78787878787879,1991.3419913419914,44.62445508173732,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,deepseek-v4.1-flash-1017,competencia_2,231,0.5872479327975495,31.68831168831169,1600.0,40.0,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,deepseek-v4.1-flash-1017,competencia_3,231,0.5813642674555906,29.437229437229437,1451.082251082251,38.09307353157856,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,deepseek-v4.1-flash-1017,competencia_4,231,0.4090710930881034,33.67965367965368,1615.5844155844156,40.194333127748436,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,deepseek-v4.1-flash-1017,competencia_5,231,0.6688702632510919,32.72727272727273,1766.2337662337663,42.02658404193429,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,deepseek-v4.1-flash-1017,total,231,0.6708095930486144,117.4891774891775,19942.85714285714,141.21918121437025,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,gemma-4-31b-it,competencia_1,231,0.5569151398902044,26.32034632034632,1104.7619047619048,33.237958793552664,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,gemma-4-31b-it,competencia_2,231,0.5630720150619738,27.01298701298701,1503.030303030303,38.76893476780479,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,gemma-4-31b-it,competencia_3,231,0.4903679940199025,29.437229437229437,1471.861471861472,38.364846824423424,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,gemma-4-31b-it,competencia_4,231,0.5460412553611547,20.0,749.7835497835498,27.382175767888675,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,gemma-4-31b-it,competencia_5,231,0.7273869346733668,29.264069264069263,1503.030303030303,38.76893476780479,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,gemma-4-31b-it,total,231,0.7139722112590601,89.95670995670996,12739.39393939394,112.86892370973483,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,gpt-oss-120b,competencia_1,231,0.21671547645866174,57.142857142857146,4013.852813852814,63.35497465750274,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,gpt-oss-120b,competencia_2,231,0.4652004051512082,38.095238095238095,2105.627705627706,45.88711916897492,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,gpt-oss-120b,competencia_3,231,0.4426098089187216,39.48051948051948,2095.2380952380954,45.77377082170635,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,gpt-oss-120b,competencia_4,231,0.26695965390882015,44.935064935064936,2640.692640692641,51.387670123217696,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,gpt-oss-120b,competencia_5,231,0.6846817938727175,32.20779220779221,1856.2770562770563,43.08453384077698,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,gpt-oss-120b,total,231,0.448157846659765,171.6883116883117,40417.316017316014,201.0405830107842,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,llama-3.3-70b,competencia_1,231,0.49995507233354297,21.99134199134199,917.7489177489177,30.2943710571604,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,llama-3.3-70b,competencia_2,231,0.5797172306557876,30.12987012987013,1572.2943722943724,39.652167308917335,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,llama-3.3-70b,competencia_3,231,0.5831866805077233,27.186147186147185,1402.5974025974026,37.451267035941555,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,llama-3.3-70b,competencia_4,231,0.4936109844454577,25.36796536796537,1123.8095238095239,33.523268393901034,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,llama-3.3-70b,competencia_5,231,0.44940132295068247,41.03896103896104,2957.5757575757575,54.38359824042316,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,llama-3.3-70b,total,231,0.6682619570568911,105.36796536796537,17864.935064935064,133.65977354812128,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,mimo-v2.6-flash,competencia_1,231,0.5922778225511027,22.683982683982684,917.7489177489177,30.2943710571604,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,mimo-v2.6-flash,competencia_2,231,0.4985934569702022,31.68831168831169,1731.6017316017317,41.61251892882395,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,mimo-v2.6-flash,competencia_3,231,0.6106403679866252,26.147186147186147,1277.922077922078,35.74803600090609,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,mimo-v2.6-flash,competencia_4,231,0.5305739288065,23.80952380952381,978.3549783549784,31.27866650538316,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,mimo-v2.6-flash,competencia_5,231,0.626853982084292,35.67099567099567,2057.1428571428573,45.355736761107266,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,mimo-v2.6-flash,total,231,0.7099613996837881,91.34199134199135,14401.731601731602,120.00721479032669,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,qwen3.8-27b,competencia_1,231,0.4659861938757449,32.900432900432904,1492.6406926406926,38.63470839336946,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,qwen3.8-27b,competencia_2,231,0.5763859500634787,32.03463203463203,1620.7792207792209,40.25890237921572,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,qwen3.8-27b,competencia_3,231,0.629346044987338,28.3982683982684,1305.6277056277056,36.133470711069336,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,qwen3.8-27b,competencia_4,231,0.4573740414922144,28.658008658008658,1296.969696969697,36.0134654951408,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,qwen3.8-27b,competencia_5,231,0.737893112097241,30.476190476190474,1710.8225108225108,41.3620902617664,0,0,Por competências,Zero-shot
-zero-shot_estruturada.jsonl,zero-shot,estruturada,qwen3.8-27b,total,231,0.6588093478992229,119.39393939393939,20275.324675324675,142.3914487436822,0,0,Por competências,Zero-shot
-zero-shot_holistica.jsonl,zero-shot,holistica,deepseek-v4.1-flash-1017,total,231,0.6830355252524103,99.48051948051948,15655.411255411256,125.12158588913128,0,0,Global,Zero-shot
-zero-shot_holistica.jsonl,zero-shot,holistica,gemma-4-31b-it,total,231,0.6668168805837382,102.07792207792208,15108.225108225108,122.91552020890245,0,0,Global,Zero-shot
-zero-shot_holistica.jsonl,zero-shot,holistica,gpt-oss-120b,total,231,0.3969679273486316,204.5887445887446,56638.96103896104,237.989413711957,0,0,Global,Zero-shot
-zero-shot_holistica.jsonl,zero-shot,holistica,llama-3.3-70b,total,231,0.6241019690147596,119.56709956709956,23600.0,153.62291495737216,0,0,Global,Zero-shot
-zero-shot_holistica.jsonl,zero-shot,holistica,mimo-v2.6-flash,total,231,0.5082422125358808,147.27272727272728,30339.39393939394,174.18207123407947,0,0,Global,Zero-shot
-zero-shot_holistica.jsonl,zero-shot,holistica,qwen3.8-27b,total,231,0.5562692145474029,165.97402597402598,40638.96103896104,201.59107380774833,0,0,Global,Zero-shot
+cot_estruturada.jsonl,cot,estruturada,deepseek-v4.1-flash-1017,competencia_1,234,0.43026772183869333,27.60683760683761,1235.8974358974358,35.15533296524776,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,deepseek-v4.1-flash-1017,competencia_2,234,0.4360353542179095,30.5982905982906,1829.059829059829,42.767509035011955,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,deepseek-v4.1-flash-1017,competencia_3,234,0.4847729202037351,31.28205128205128,1702.5641025641025,41.26213885105936,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,deepseek-v4.1-flash-1017,competencia_4,234,0.43675385647216636,24.786324786324787,1104.2735042735044,33.23061095245624,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,deepseek-v4.1-flash-1017,competencia_5,234,0.7128957528957529,30.512820512820515,1711.111111111111,41.36557881996952,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,deepseek-v4.1-flash-1017,total,234,0.6318123404836625,107.17948717948718,17405.128205128207,131.92849656207034,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,gemma-4-31b-it,competencia_1,234,0.5825533128426122,23.333333333333332,962.3931623931624,31.022462223253047,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,gemma-4-31b-it,competencia_2,234,0.6274888236800126,27.863247863247864,1658.1196581196582,40.720015448421165,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,gemma-4-31b-it,competencia_3,234,0.5916867147821439,28.54700854700855,1606.837606837607,40.085378965872415,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,gemma-4-31b-it,competencia_4,234,0.578684518117097,24.102564102564102,1042.7350427350427,32.291408187551106,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,gemma-4-31b-it,competencia_5,234,0.7586057118036703,28.974358974358974,1656.4102564102564,40.69902033722994,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,gemma-4-31b-it,total,234,0.7208431848656913,99.65811965811966,16625.641025641027,128.94045534913016,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,gpt-oss-120b,competencia_1,234,0.23208475793612704,52.05128205128205,3389.74358974359,58.22150453005822,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,gpt-oss-120b,competencia_2,234,0.4367735117999295,37.77777777777778,2102.5641025641025,45.85372506748064,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,gpt-oss-120b,competencia_3,234,0.38450218207652487,39.48717948717949,2126.4957264957266,46.11394286434122,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,gpt-oss-120b,competencia_4,234,0.26453463109411657,39.82905982905983,2225.641025641026,47.17670002915661,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,gpt-oss-120b,competencia_5,234,0.6639979114089287,32.9059829059829,1861.5384615384614,43.14554973040049,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,gpt-oss-120b,total,234,0.4643075712029323,153.33333333333334,33685.470085470086,183.53601849628885,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,llama-3.3-70b,competencia_1,234,0.5138617727450215,18.54700854700855,709.4017094017094,26.634596099841826,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,llama-3.3-70b,competencia_2,234,0.37269290638203245,35.042735042735046,2225.641025641026,47.17670002915661,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,llama-3.3-70b,competencia_3,234,0.4499948341770843,30.085470085470085,1866.6666666666667,43.20493798938573,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,llama-3.3-70b,competencia_4,234,0.4586029533764725,20.512820512820515,858.1196581196581,29.293679490969687,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,llama-3.3-70b,competencia_5,234,0.37063926969367156,52.39316239316239,4384.615384615385,66.21642835894568,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,llama-3.3-70b,total,234,0.5197954321598052,124.95726495726495,25343.589743589742,159.19670142182514,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,mimo-v2.6-flash,competencia_1,234,0.5644159684573682,21.28205128205128,839.3162393162393,28.97095509844712,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,mimo-v2.6-flash,competencia_2,234,0.3186184293457708,36.06837606837607,2369.230769230769,48.674744675558074,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,mimo-v2.6-flash,competencia_3,234,0.4286651361102001,29.23076923076923,1832.4786324786326,42.80746000965991,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,mimo-v2.6-flash,competencia_4,234,0.5159201295196978,18.11965811965812,707.6923076923077,26.602486870447052,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,mimo-v2.6-flash,competencia_5,234,0.5771008092110369,38.547008547008545,2627.3504273504273,51.25768651968627,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,mimo-v2.6-flash,total,234,0.5626434180700288,101.7094017094017,19230.76923076923,138.67504905630727,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,qwen3.8-27b,competencia_1,234,0.32383572927666027,40.94017094017094,2254.7008547008545,47.48369040734781,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,qwen3.8-27b,competencia_2,234,0.5621022912368334,30.76923076923077,1767.5213675213674,42.04190014166067,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,qwen3.8-27b,competencia_3,234,0.5962196048632218,28.376068376068375,1490.5982905982905,38.608267127628125,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,qwen3.8-27b,competencia_4,234,0.40990371389270974,30.427350427350426,1466.6666666666667,38.297084310253524,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,qwen3.8-27b,competencia_5,234,0.6901511475481072,32.05128205128205,1875.2136752136753,43.30373742777493,0,0,Por competências,CoT
+cot_estruturada.jsonl,cot,estruturada,qwen3.8-27b,total,234,0.6523477425777839,113.67521367521367,19907.69230769231,141.09462182412307,0,0,Por competências,CoT
+cot_holistica.jsonl,cot,holistica,deepseek-v4.1-flash-1017,total,234,0.5778389647613755,117.77777777777777,21863.247863247863,147.86225976647273,0,0,Global,CoT
+cot_holistica.jsonl,cot,holistica,gemma-4-31b-it,total,234,0.7313968701690651,92.99145299145299,13083.760683760684,114.38426764096837,0,0,Global,CoT
+cot_holistica.jsonl,cot,holistica,gpt-oss-120b,total,234,0.2765789705678626,231.7948717948718,75531.62393162394,274.8301728915949,0,0,Global,CoT
+cot_holistica.jsonl,cot,holistica,llama-3.3-70b,total,234,0.5561027932789377,131.28205128205127,27039.31623931624,164.43635923759757,0,0,Global,CoT
+cot_holistica.jsonl,cot,holistica,mimo-v2.6-flash,total,234,0.5107834617430944,137.77777777777777,33343.58974358974,182.6022720110288,0,0,Global,CoT
+cot_holistica.jsonl,cot,holistica,qwen3.8-27b,total,234,0.4800903122257917,206.66666666666666,65254.70085470085,255.44999677960627,0,0,Global,CoT
+few-shot_estruturada.jsonl,few-shot,estruturada,deepseek-v4.1-flash-1017,competencia_1,234,0.5012016348106996,32.05128205128205,1488.888888888889,38.58612300930075,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,deepseek-v4.1-flash-1017,competencia_2,234,0.5355975590245241,33.162393162393165,1781.1965811965813,42.20422468422541,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,deepseek-v4.1-flash-1017,competencia_3,234,0.6238258761741238,27.521367521367523,1305.982905982906,36.138385492200754,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,deepseek-v4.1-flash-1017,competencia_4,234,0.4819277108433735,29.4017094017094,1323.076923076923,36.374124361651965,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,deepseek-v4.1-flash-1017,competencia_5,234,0.6721634316978414,33.24786324786325,1875.2136752136753,43.30373742777493,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,deepseek-v4.1-flash-1017,total,234,0.6966804490386809,104.95726495726495,17528.20512820513,132.39412799744983,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,gemma-4-31b-it,competencia_1,234,0.6800902374226745,19.23076923076923,723.0769230769231,26.890089681459283,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,gemma-4-31b-it,competencia_2,234,0.45834461218115563,33.504273504273506,2280.3418803418804,47.752925358996386,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,gemma-4-31b-it,competencia_3,234,0.5676139912554654,25.982905982905983,1456.4102564102564,38.162943497721145,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,gemma-4-31b-it,competencia_4,234,0.6390569257018768,17.435897435897434,611.965811965812,24.737942759368895,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,gemma-4-31b-it,competencia_5,234,0.6570098292809105,33.58974358974359,2005.128205128205,44.778657920132055,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,gemma-4-31b-it,total,234,0.7031061385877435,87.52136752136752,15128.205128205129,122.99676877139956,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,gpt-oss-120b,competencia_1,234,0.2741722850593642,44.87179487179487,2678.6324786324785,51.75550674693929,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,gpt-oss-120b,competencia_2,234,0.4442941927728945,36.23931623931624,1945.2991452991453,44.10554551639901,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,gpt-oss-120b,competencia_3,234,0.462527098172809,36.58119658119658,1825.6410256410256,42.72752070552451,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,gpt-oss-120b,competencia_4,234,0.3120858609426038,37.94871794871795,1938.4615384615386,44.02796314232057,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,gpt-oss-120b,competencia_5,234,0.7100292235010224,30.17094017094017,1622.2222222222222,40.2768199119819,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,gpt-oss-120b,total,234,0.5292930962624598,141.7094017094017,27292.30769230769,165.20383679656987,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,llama-3.3-70b,competencia_1,234,0.6134852801519468,18.034188034188034,695.7264957264957,26.376627830837204,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,llama-3.3-70b,competencia_2,234,0.5738656390253072,29.572649572649574,1589.7435897435898,39.87158875369265,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,llama-3.3-70b,competencia_3,234,0.5415913200723328,28.376068376068375,1688.888888888889,41.09609335312651,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,llama-3.3-70b,competencia_4,234,0.558918766718288,20.0,823.9316239316239,28.704209167500572,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,llama-3.3-70b,competencia_5,234,0.2986683183648188,52.39316239316239,4466.666666666667,66.8331255192114,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,llama-3.3-70b,total,234,0.6378903992746251,107.6923076923077,20270.08547008547,142.37305036447546,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,mimo-v2.6-flash,competencia_1,234,0.6299891827834008,20.085470085470085,784.6153846153846,28.010986855435576,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,mimo-v2.6-flash,competencia_2,234,0.489462633175208,31.45299145299145,1726.4957264957266,41.551121844009536,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,mimo-v2.6-flash,competencia_3,234,0.5518195360715046,27.692307692307693,1476.923076923077,38.43075691322091,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,mimo-v2.6-flash,competencia_4,234,0.5267207033933232,22.22222222222222,905.982905982906,30.09954992990603,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,mimo-v2.6-flash,competencia_5,234,0.6188997623075441,37.52136752136752,2340.17094017094,48.37531333408539,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,mimo-v2.6-flash,total,234,0.6874851432742217,91.28205128205128,15251.28205128205,123.49608111710286,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,qwen3.8-27b,competencia_1,234,0.5230858435044792,27.77777777777778,1201.7094017094016,34.66568045934483,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,qwen3.8-27b,competencia_2,234,0.5771072678097319,29.914529914529915,1494.017094017094,38.65251730504876,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,qwen3.8-27b,competencia_3,234,0.6065494173500215,26.324786324786324,1278.6324786324785,35.75797084053398,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,qwen3.8-27b,competencia_4,234,0.5366040628593332,24.615384615384617,953.8461538461538,30.88439984597651,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,qwen3.8-27b,competencia_5,234,0.7616490811845747,27.77777777777778,1505.982905982906,38.80699558047371,0,0,Por competências,Few-shot
+few-shot_estruturada.jsonl,few-shot,estruturada,qwen3.8-27b,total,234,0.7154742760594486,98.80341880341881,14998.290598290598,122.46750833707118,0,0,Por competências,Few-shot
+few-shot_holistica.jsonl,few-shot,holistica,deepseek-v4.1-flash-1017,total,234,0.7061806066950602,88.03418803418803,13302.564102564103,115.3367422054399,0,0,Global,Few-shot
+few-shot_holistica.jsonl,few-shot,holistica,gemma-4-31b-it,total,234,0.7381503426133151,85.12820512820512,12625.641025641025,112.3638777616767,0,0,Global,Few-shot
+few-shot_holistica.jsonl,few-shot,holistica,gpt-oss-120b,total,234,0.4330377145834855,177.26495726495727,41965.81196581197,204.85558807562944,0,0,Global,Few-shot
+few-shot_holistica.jsonl,few-shot,holistica,llama-3.3-70b,total,234,0.5445004711920569,109.57264957264957,21425.641025641027,146.37500136854322,0,0,Global,Few-shot
+few-shot_holistica.jsonl,few-shot,holistica,mimo-v2.6-flash,total,234,0.6404352257637189,100.51282051282051,16338.461538461539,127.82199160731903,0,0,Global,Few-shot
+few-shot_holistica.jsonl,few-shot,holistica,qwen3.8-27b,total,234,0.743360994504532,98.11965811965813,15025.641025641025,122.57912149155347,0,0,Global,Few-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,deepseek-v4.1-flash-1017,competencia_1,234,0.3900621987997952,39.23076923076923,2035.8974358974358,45.120920157920494,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,deepseek-v4.1-flash-1017,competencia_2,234,0.5811022549219974,31.965811965811966,1617.094017094017,40.21310752844173,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,deepseek-v4.1-flash-1017,competencia_3,234,0.5748833907929426,29.743589743589745,1470.08547008547,38.341693625679476,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,deepseek-v4.1-flash-1017,competencia_4,234,0.4034632034632035,33.84615384615385,1630.7692307692307,40.382783841251346,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,deepseek-v4.1-flash-1017,competencia_5,234,0.664432569513631,32.9059829059829,1786.3247863247864,42.264935659773414,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,deepseek-v4.1-flash-1017,total,234,0.6624162270534972,118.80341880341881,20413.675213675215,142.87643337400053,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,gemma-4-31b-it,competencia_1,234,0.5446620805545345,26.752136752136753,1140.1709401709402,33.76641734284139,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,gemma-4-31b-it,competencia_2,234,0.5600637253642367,27.00854700854701,1500.854700854701,38.74086603129441,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,gemma-4-31b-it,competencia_3,234,0.4867795784086755,29.572649572649574,1476.923076923077,38.43075691322091,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,gemma-4-31b-it,competencia_4,234,0.5430909966297545,20.0,748.7179487179487,27.362710916828924,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,gemma-4-31b-it,competencia_5,234,0.7250013880406418,29.487179487179485,1519.6581196581196,38.982792609792845,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,gemma-4-31b-it,total,234,0.7113857994509897,90.42735042735043,12789.74358974359,113.09174854844004,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,gpt-oss-120b,competencia_1,234,0.20972477219463093,57.69230769230769,4094.017094017094,63.98450667167087,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,gpt-oss-120b,competencia_2,234,0.4557897313778292,38.46153846153846,2143.5897435897436,46.29891730472478,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,gpt-oss-120b,competencia_3,234,0.4313553045732271,40.0,2153.846153846154,46.40954808922571,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,gpt-oss-120b,competencia_4,234,0.26276526399652356,45.2991452991453,2676.923076923077,51.73898991015458,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,gpt-oss-120b,competencia_5,234,0.6861300874518792,32.22222222222222,1854.7008547008547,43.06623799103951,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,gpt-oss-120b,total,234,0.438186882194178,174.01709401709402,41500.8547008547,203.71758564457488,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,llama-3.3-70b,competencia_1,234,0.49100091462202244,22.307692307692307,935.042735042735,30.57846848752787,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,llama-3.3-70b,competencia_2,234,0.576416539050536,30.256410256410255,1576.068376068376,39.69972765735775,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,llama-3.3-70b,competencia_3,234,0.5791954745443118,27.35042735042735,1408.5470085470085,37.53061428416818,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,llama-3.3-70b,competencia_4,234,0.49149922720247297,25.47008547008547,1124.7863247863247,33.53783422921529,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,llama-3.3-70b,competencia_5,234,0.4479223675289774,41.111111111111114,2962.3931623931626,54.42787119108336,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,llama-3.3-70b,total,234,0.6646590610630627,105.98290598290598,17945.299145299145,133.9600654870665,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,mimo-v2.6-flash,competencia_1,234,0.5715385158058786,23.333333333333332,976.0683760683761,31.242093016767875,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,mimo-v2.6-flash,competencia_2,234,0.49461980830670926,31.794871794871796,1733.3333333333333,41.63331998932265,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,mimo-v2.6-flash,competencia_3,234,0.6029789969995714,26.495726495726494,1299.145299145299,36.043658237549906,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,mimo-v2.6-flash,competencia_4,234,0.5209407621682807,24.102564102564102,1001.7094017094017,31.649793075301485,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,mimo-v2.6-flash,competencia_5,234,0.62639817472116,35.64102564102564,2059.82905982906,45.38533970159373,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,mimo-v2.6-flash,total,234,0.7021501369707699,92.64957264957265,14738.461538461539,121.40206562683166,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,qwen3.8-27b,competencia_1,234,0.45317198652222745,33.41880341880342,1543.5897435897436,39.28854468658446,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,qwen3.8-27b,competencia_2,234,0.5734809937144567,32.136752136752136,1623.931623931624,40.29803498846593,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,qwen3.8-27b,competencia_3,234,0.6257122863141058,28.54700854700855,1312.820512820513,36.232865092627065,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,qwen3.8-27b,competencia_4,234,0.450181258925629,28.88888888888889,1316.2393162393162,36.28001262733127,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,qwen3.8-27b,competencia_5,234,0.7331085855017462,30.854700854700855,1738.4615384615386,41.694862254977394,0,0,Por competências,Zero-shot
+zero-shot_estruturada.jsonl,zero-shot,estruturada,qwen3.8-27b,total,234,0.6525676216801137,120.51282051282051,20611.965811965812,143.56867977370905,0,0,Por competências,Zero-shot
+zero-shot_holistica.jsonl,zero-shot,holistica,deepseek-v4.1-flash-1017,total,234,0.6825565437191305,99.31623931623932,15552.136752136752,124.70820643460779,0,0,Global,Zero-shot
+zero-shot_holistica.jsonl,zero-shot,holistica,gemma-4-31b-it,total,234,0.6633849655745451,102.56410256410257,15176.068376068377,123.19118627591982,0,0,Global,Zero-shot
+zero-shot_holistica.jsonl,zero-shot,holistica,gpt-oss-120b,total,234,0.38988905510503313,206.66666666666666,57644.444444444445,240.09257473825477,0,0,Global,Zero-shot
+zero-shot_holistica.jsonl,zero-shot,holistica,llama-3.3-70b,total,234,0.6206124715832291,120.0,23743.589743589742,154.08955105259327,0,0,Global,Zero-shot
+zero-shot_holistica.jsonl,zero-shot,holistica,mimo-v2.6-flash,total,234,0.499550014226273,148.71794871794873,30888.88888888889,175.75235101952092,0,0,Global,Zero-shot
+zero-shot_holistica.jsonl,zero-shot,holistica,qwen3.8-27b,total,234,0.5483347247361718,167.86324786324786,41466.666666666664,203.6336579906835,0,0,Global,Zero-shot
