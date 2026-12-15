@@ -72,7 +72,7 @@ Também é possível criar um arquivo `.env` na raiz do projeto:
 OPENROUTER_API_KEY=sua-chave
 ```
 
-O arquivo `.env` é ignorado pelo Git; não publique sua chave.
+O arquivo `.env` deve ser ignorado pelo Git;
 
 ## Como executar
 
@@ -168,4 +168,4 @@ Os arquivos de resultados são JSONL: cada linha contém uma avaliação e inclu
 
 ## Citação e dados
 
-O pré-processamento identifica como origem do corpus o dataset `kamel-usp/aes_enem_dataset` e o trabalho de Silveira, Barbosa e Mauá (2024).
+Os dados de redações utilizados fazem parte do subconjunto `sourceAWithFGraders` do dataset `kamel-usp/aes_enem_dataset` relatado no trabalho "A New Benchmark for Automatic Essay Scoring in Portuguese" de Silveira, Barbosa e Mauá (2024).
